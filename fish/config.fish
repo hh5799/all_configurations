@@ -11,3 +11,4 @@ end
 
 alias cls="clear"
 alias ll="ls -la"
+alias fastfetch="fastfetch --logo-type small"
